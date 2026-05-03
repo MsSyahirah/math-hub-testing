@@ -1,0 +1,86 @@
+<header class="top">
+  <div class="container brand">
+    <div class="logo">ITE</div>
+    <div>
+      <h1>Foundation Math Hub</h1>
+      <p>Anytime learning for foundational mathematics</p>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="panel" id="loginPage">
+    <h2>Login</h2>
+    <p class="muted">Use the same login page for student and teacher access.</p>
+
+    <div class="login-card">
+      <label>Email / Username</label>
+      <input id="loginEmail" type="text" placeholder="student@school.edu.sg or teacher@school.edu.sg">
+
+      <label>Password</label>
+      <input id="loginPassword" type="password" placeholder="Prototype password">
+
+      <button class="btn primary" id="loginBtn">Login</button>
+    </div>
+  </section>
+
+  <section class="panel hidden" id="progressPanel">
+    <div class="row">
+      <div>
+        <h2>Your Progress</h2>
+        <p class="muted" id="welcomeText"></p>
+      </div>
+      <button class="btn ghost" id="logoutBtn">Logout</button>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <p id="progressText">0 / 3 Main Topics Completed</p>
+  </section>
+
+  <section class="panel hidden" id="homePage">
+    <h2>Choose a Topic</h2>
+    <p class="muted">These areas were selected based on the survey findings.</p>
+    <div class="grid" id="topicContainer"></div>
+  </section>
+
+  <section class="panel hidden" id="subtopicPage">
+    <button class="btn ghost" id="backHome">← Back to Topics</button>
+    <h2 id="topicTitle"></h2>
+    <p class="muted" id="topicDescription"></p>
+    <div class="subgrid" id="subtopicContainer"></div>
+  </section>
+
+  <section class="panel hidden" id="lessonPage">
+    <button class="btn ghost" id="backSubtopics">← Back to Subtopics</button>
+    <h2 id="lessonTitle"></h2>
+    <p class="muted" id="lessonFlow"></p>
+    <div id="lessonContent"></div>
+  </section>
+
+  <section class="panel hidden" id="teacherPage">
+    <div class="row">
+      <div>
+        <h2>Teacher Dashboard Prototype</h2>
+        <p class="muted" id="teacherWelcome"></p>
+      </div>
+      <button class="btn ghost" id="teacherLogoutBtn">Logout</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Student</th>
+          <th>Progress</th>
+          <th>Completed Lesson</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="teacherTable"></tbody>
+    </table>
+  </section>
+
+</main>
